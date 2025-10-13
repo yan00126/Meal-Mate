@@ -10,7 +10,7 @@ export default function Home() {
               src="https://plus.unsplash.com/premium_photo-1661777702966-aed29ab4106b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1740" 
               alt="Scenic Unsplash Image" 
               style="width:100%; height:auto; border-radius:12px;"
-          >
+          />
           <h1 className="text-6xl font-extrabold mb-6 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
             🍽️ Welcome to MealMate
           </h1>
