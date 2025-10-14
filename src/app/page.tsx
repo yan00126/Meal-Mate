@@ -7,7 +7,7 @@ export default function Home() {
       <PageContainer className="flex flex-col items-center justify-center min-h-screen">
         <div className="max-w-4xl text-center animation-fade-in">
           <h1 className="text-6xl font-extrabold mb-6 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-            🍽️ Welcome to MealMate
+            🍽️ Welcome to MealBuddy
           </h1>
           <p className="text-xl text-gray-600 dark:text-gray-300 mb-12 max-w-2xl mx-auto">
             Discover delicious recipes from around the world or create and manage your own culinary masterpieces!
